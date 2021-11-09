@@ -1,0 +1,1 @@
+<a href="https://github.com/wtfsystems/wtengine/wiki">Index</a>
