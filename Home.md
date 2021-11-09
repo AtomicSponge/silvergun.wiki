@@ -5,10 +5,10 @@ Leaving this up for now due to formatting reasons.  This will be updated/re-writ
 
 - <a href="https://github.com/wtfsystems/wtengine/wiki/Main-Engine-Object">Main Engine Object</a>
 - <a href="https://github.com/wtfsystems/wtengine/wiki/Build-Flags">Build Flags</a>
-- <a href="#entities--components--systems">ECS</a>
-    - <a href="#entities">Entities</a>
-    - <a href="#components">Components</a>
-    - <a href="#systems">Systems</a>
+- <a href="https://github.com/wtfsystems/wtengine/wiki/Entities---Components---Systems">ECS</a>
+    - <a href="https://github.com/wtfsystems/wtengine/wiki/Entities---Components---Systems#entities">Entities</a>
+    - <a href="https://github.com/wtfsystems/wtengine/wiki/Entities---Components---Systems#components">Components</a>
+    - <a href="https://github.com/wtfsystems/wtengine/wiki/Entities---Components---Systems#systems">Systems</a>
 - <a href="#components-with-custom-functions">Components with Custom Functions</a>
     - <a href="#background--overlay">Background & Overlay</a>
     - <a href="#dispatcher">Dispatcher</a>
