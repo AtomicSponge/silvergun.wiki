@@ -9,10 +9,10 @@ Leaving this up for now due to formatting reasons.  This will be updated/re-writ
     - <a href="https://github.com/wtfsystems/wtengine/wiki/Entities---Components---Systems#entities">Entities</a>
     - <a href="https://github.com/wtfsystems/wtengine/wiki/Entities---Components---Systems#components">Components</a>
     - <a href="https://github.com/wtfsystems/wtengine/wiki/Entities---Components---Systems#systems">Systems</a>
-- <a href="#components-with-custom-functions">Components with Custom Functions</a>
-    - <a href="#background--overlay">Background & Overlay</a>
-    - <a href="#dispatcher">Dispatcher</a>
-    - <a href="#ai">Ai</a>
+- <a href="https://github.com/wtfsystems/wtengine/wiki/Components-with-Custom-Functions">Components with Custom Functions</a>
+    - <a href="https://github.com/wtfsystems/wtengine/wiki/Components-with-Custom-Functions#background--overlay">Background & Overlay</a>
+    - <a href="https://github.com/wtfsystems/wtengine/wiki/Components-with-Custom-Functions#dispatcher">Dispatcher</a>
+    - <a href="https://github.com/wtfsystems/wtengine/wiki/Components-with-Custom-Functions#ai">Ai</a>
 - <a href="#messaging-and-commands">Messaging and Commands</a>
     - <a href="#message-format">Message format</a>
     - <a href="#examples">Examples</a>
