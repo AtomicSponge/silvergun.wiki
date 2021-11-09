@@ -1,5 +1,3 @@
------
-
 ## Build Flags
 
 All build flags are defined in __wtengine/_globals/_defines.hpp__
