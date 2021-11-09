@@ -4,7 +4,7 @@ Leaving this up for now due to formatting reasons.  This will be updated/re-writ
 ## Index
 
 - <a href="https://github.com/wtfsystems/wtengine/wiki/Main-Engine-Object">Main Engine Object</a>
-- <a href="#build-flags">Build Flags</a>
+- <a href="https://github.com/wtfsystems/wtengine/wiki/Build-Flags">Build Flags</a>
 - <a href="#entities--components--systems">ECS</a>
     - <a href="#entities">Entities</a>
     - <a href="#components">Components</a>
