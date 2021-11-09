@@ -20,4 +20,4 @@ Leaving this up for now due to formatting reasons.  This will be updated/re-writ
 - <a href="https://github.com/wtfsystems/wtengine/wiki/Setting-up-PhysicsFS">Setting up PhysicsFS</a>
 - <a href="https://github.com/wtfsystems/wtengine/wiki/Setting-up-the-Renderer">Setting up the Renderer</a>
 - <a href="https://github.com/wtfsystems/wtengine/wiki/Spawning-Entities">Spawning Entities</a>
-- <a href="#variables">Variables</a>
+- <a href="https://github.com/wtfsystems/wtengine/wiki/Variables">Variables</a>
