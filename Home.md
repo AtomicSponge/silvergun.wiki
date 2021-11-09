@@ -13,10 +13,10 @@ Leaving this up for now due to formatting reasons.  This will be updated/re-writ
     - <a href="https://github.com/wtfsystems/wtengine/wiki/Components-with-Custom-Functions#background--overlay">Background & Overlay</a>
     - <a href="https://github.com/wtfsystems/wtengine/wiki/Components-with-Custom-Functions#dispatcher">Dispatcher</a>
     - <a href="https://github.com/wtfsystems/wtengine/wiki/Components-with-Custom-Functions#ai">Ai</a>
-- <a href="#messaging-and-commands">Messaging and Commands</a>
-    - <a href="#message-format">Message format</a>
-    - <a href="#examples">Examples</a>
-    - <a href="#built-in-messages">Built-In Messages</a>
+- <a href="https://github.com/wtfsystems/wtengine/wiki/Messaging-and-Commands">Messaging and Commands</a>
+    - <a href="https://github.com/wtfsystems/wtengine/wiki/Messaging-and-Commands#message-format">Message format</a>
+    - <a href="https://github.com/wtfsystems/wtengine/wiki/Messaging-and-Commands#examples">Examples</a>
+    - <a href="https://github.com/wtfsystems/wtengine/wiki/Messaging-and-Commands#built-in-messages">Built-In Messages</a>
 - <a href="#setting-up-physicsfs">Setting up PhysicsFS</a>
 - <a href="#setting-up-the-renderer">Setting up the Renderer</a>
 - <a href="#spawning-entities">Spawning Entities</a>
