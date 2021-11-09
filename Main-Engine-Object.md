@@ -1,7 +1,5 @@
 Needs review
 
-## Main Engine Object
-
 Creating a game is done by extending the __engine__ object and implementing the members below.
 
 
