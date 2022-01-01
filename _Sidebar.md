@@ -1,2 +1,2 @@
 ### Additional References
-- [Allegro Docs](https://liballeg.org/a5docs/trunk/)
+- [Allegro 5 Reference Manual](https://liballeg.org/a5docs/trunk/)
