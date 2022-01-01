@@ -30,7 +30,7 @@ mgr::messages::add_message(message("entities", "first_entity", "second_entity", 
 
 Needs review
 
-#### Built-In Messages
+#### Built-In Commands
 
 | Description | System | Commmand | Arguments |
 | ----------- | ------ | -------- | --------- |
