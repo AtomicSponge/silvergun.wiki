@@ -1,5 +1,4 @@
-__NOTE:__ _The following is incomplete, outdated, and is a work in progress._
-Leaving this up for now due to formatting reasons.  This will be updated/re-written later.
+__NOTE:__ _The following is incomplete, outdated, and is a work in progress.  This will be updated/re-written later as the engine work progresses._
 
 ## Index
 
