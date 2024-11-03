@@ -1,8 +1,5 @@
 Needs review
 
-Creating a game is done by extending the __engine__ object and implementing the members below.
-
-
 *Required:*
 ```
 virtual void load_menus(void) - Define menus here
