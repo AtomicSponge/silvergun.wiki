@@ -16,7 +16,6 @@ __NOTE:__ _The following is incomplete, outdated, and is a work in progress.  Th
     - <a href="https://github.com/wtfsystems/wtengine/wiki/Messaging-and-Commands#message-format">Message format</a>
     - <a href="https://github.com/wtfsystems/wtengine/wiki/Messaging-and-Commands#examples">Examples</a>
     - <a href="https://github.com/wtfsystems/wtengine/wiki/Messaging-and-Commands#built-in-commands">Built-In Commands</a>
-- <a href="https://github.com/wtfsystems/wtengine/wiki/Setting-up-PhysicsFS">Setting up PhysicsFS</a>
 - <a href="https://github.com/wtfsystems/wtengine/wiki/Setting-up-the-Renderer">Setting up the Renderer</a>
 - <a href="https://github.com/wtfsystems/wtengine/wiki/Spawning-Entities">Spawning Entities</a>
 - <a href="https://github.com/wtfsystems/wtengine/wiki/Variables">Variables</a>
